@@ -1,0 +1,22 @@
+{
+	"name": "iwer-example",
+	"private": true,
+	"devDependencies": {
+		"css-loader": "^7.1.2",
+		"html-webpack-plugin": "^5.6.4",
+		"style-loader": "4.0.0",
+		"webpack": "^5.102.1",
+		"webpack-cli": "6.0.1",
+		"webpack-dev-server": "5.2.2"
+	},
+	"scripts": {
+		"build": "webpack",
+		"ci-build": "NODE_ENV=development npm install && NODE_ENV=production npm run build",
+		"serve": "webpack serve"
+	},
+	"dependencies": {
+		"@iwer/devui": "1.1.2",
+		"iwer": "2.1.1",
+		"three": "npm:super-three@0.175.0"
+	}
+}
